@@ -1,0 +1,230 @@
+<html>
+  <head>
+    <meta charset="utf-8" />
+
+    <style>
+      @page {
+        size: A4;
+        margin: 10mm 18mm 18mm 18mm;
+      }
+
+      body {
+        font-family: Arial, Helvetica, sans-serif;
+        font-size: 10.5px;
+        color: #000;
+        line-height: 1;
+      }
+
+      .header {
+        display: table;
+        width: 100%;
+        margin-bottom: 10px;
+      }
+
+      .header-left,
+      .header-right {
+        display: table-cell;
+        vertical-align: top;
+      }
+
+      .header-left {
+        width: 70%;
+      }
+
+      .header-right {
+        width: 30%;
+        text-align: right;
+      }
+
+      .header-left h1 {
+        margin: 0;
+        font-size: 18px;
+        font-weight: bold;
+      }
+
+      .order-number,
+      .invoice-date {
+        font-size: 10.5px;
+        font-weight: normal;
+        margin: 0;
+        padding: 0;
+      }
+
+      .columns {
+        display: table;
+        width: 100%;
+        margin-top: 10px;
+        margin-bottom: 8px;
+      }
+
+      .address {
+        display: table-cell;
+        width: 33.33%;
+        vertical-align: top;
+        padding-right: 18px;
+        line-height: 1.05;
+      }
+
+      hr {
+        border: none;
+        border-top: 0.8px solid #111;
+        margin: 10px 0 14px 0;
+      }
+
+      h2 {
+        font-size: 11px;
+        margin: 0 0 12px 0;
+      }
+
+      table {
+        width: calc(100% + 2px);
+        border-collapse: collapse;
+        border: 1px solid #ececec;
+        table-layout: fixed;
+      }
+
+      th,
+      td {
+        font-size: 10.5px;
+        padding: 6px 7px;
+        border-top: 1px solid #ececec;
+        border-bottom: 1px solid #ececec;
+        border-left: none;
+        border-right: none;
+        vertical-align: top;
+      }
+
+      th {
+        background: #ffffff;
+        text-align: left;
+        font-weight: bold;
+      }
+
+      th:first-child,
+      td:first-child {
+        border-left: 1px solid #ececec;
+      }
+
+      th:last-child,
+      td:last-child {
+        border-right: 1px solid #ececec;
+      }
+
+      .right {
+        text-align: right;
+      }
+
+      .note-title {
+        font-weight: bold;
+        margin-top: 16px;
+        margin-bottom: 10px;
+      }
+
+      .footer {
+        margin-top: 16px;
+      }
+    </style>
+  </head>
+
+  <body>
+    <div class="header">
+      <div class="header-left">
+        <h1>Invoice</h1>
+      </div>
+
+      <div class="header-right">
+        <div class="order-number">Order #1033</div>
+        <div class="invoice-date">June 18, 2026</div>
+      </div>
+    </div>
+
+    <div class="columns">
+      <div class="address">
+        <strong>From</strong><br />
+        BM | DEV<br />
+        ANCHOR SOFTWARE<br />
+        Level 40, 140 William Street<br />
+        Melbourne VIC 3000<br />
+        Australia<br />
+        0499898919
+      </div>
+
+      <div class="address">
+        <strong>Bill to</strong><br />
+        Mohana Anton Meryl<br />
+        BITSmart<br />
+        12 Jianni Way<br />
+        Berwick VIC 3806<br />
+        Australia
+      </div>
+
+      <div class="address">
+        <strong>Ship to</strong><br />
+        Mohana Anton Meryl<br />
+        BITSmart<br />
+        12 Jianni Way<br />
+        Berwick VIC 3806<br />
+        Australia<br />
+        +61433470221
+      </div>
+    </div>
+
+    <hr />
+
+    <h2>Order Details</h2>
+
+    <table>
+      <colgroup>
+        <col style="width: 6%" />
+        <col style="width: 78%" />
+        <col style="width: 16%" />
+      </colgroup>
+
+      <thead>
+        <tr>
+          <th>Qty</th>
+          <th>Item</th>
+          <th class="right">Price</th>
+        </tr>
+      </thead>
+
+      <tbody>
+        <tr>
+          <td>2</td>
+          <td>
+            10 Gbps Bidirectional Single-Mode Optical Module — UniFi / UISP
+            Accessory - 2 Pack
+          </td>
+          <td class="right">$302.00</td>
+        </tr>
+
+        <tr>
+          <td colspan="2" class="right">Subtotal</td>
+          <td class="right">$604.00</td>
+        </tr>
+
+        <tr>
+          <td colspan="2" class="right">Tax</td>
+          <td class="right">$55.82</td>
+        </tr>
+
+        <tr>
+          <td colspan="2" class="right">Shipping</td>
+          <td class="right">$10.00</td>
+        </tr>
+
+        <tr>
+          <td colspan="2" class="right"><strong>Total</strong></td>
+          <td class="right"><strong>$614.00</strong></td>
+        </tr>
+      </tbody>
+    </table>
+
+    <p class="note-title">Note</p>
+    <p>ATL</p>
+
+    <p class="footer">
+      If you have any questions, please send an email to hello@bits-mart.com
+    </p>
+  </body>
+</html>
